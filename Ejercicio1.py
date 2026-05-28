@@ -1,1 +1,2 @@
-print ("Hola mundo")
+print ("Hola como estan")
+print ("Viva Cartago")
